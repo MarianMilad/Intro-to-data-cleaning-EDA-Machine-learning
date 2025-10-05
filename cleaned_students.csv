@@ -1,0 +1,78 @@
+fNAME,lNAME,Age,gender,country,residence,entryEXAM,prevEducation,studyHOURS,Python,DB,Programming_Average,isAdult,studyHOURS_category
+Christina,Binger,44,female,Norway,Private,72,masters,158,59.0,55,57.0,1,High
+Alex,Walekhwa,60,male,Kenya,Private,79,diploma,150,60.0,75,67.5,1,Medium
+Philip,Leo,25,male,Uganda,Sognsvann,55,high school,130,74.0,50,62.0,1,Low
+Shoni,Hlongwane,22,female,South Africa,Sognsvann,40,high school,120,75.85333333333334,44,59.92666666666667,0,Low
+Maria,Kedibone,23,female,South Africa,Sognsvann,65,high school,122,91.0,80,85.5,0,Low
+Hannah,Hansen,25,female,Norway,BI Residence,66,high school,130,88.0,59,73.5,1,Low
+Ole,Johansen,27,male,Norway,BI-Residence,90,bachelors,156,80.0,91,85.5,1,Medium
+Lars,Olsen,29,male,Norway,BIResidence,89,bachelors,160,85.0,60,72.5,1,High
+Bjørn,Larsen,31,male,Norway,BI Residence,88,bachelors,156,80.0,89,84.5,1,Medium
+Sofie,Jensen,33,female,Denmark,BI_Residence,85,bachelors,160,83.0,90,86.5,1,High
+Emma,de Vries,34,female,Netherlands,BI Residence,65,bachelors,156,79.0,58,68.5,1,Medium
+Solveig,Eliassen,36,female,Norway,Private,70,diploma,156,80.0,55,67.5,1,Medium
+Odd,Knudsen,38,male,Norway,Private,91,diploma,156,85.0,99,92.0,1,Medium
+Grethe,Myklebust,40,female,Norway,Private,77,diploma,144,70.0,76,73.0,1,Medium
+Marco,Rossi,42,male,Italy,Private,80,bachelors,152,75.0,77,76.0,1,Medium
+Ingrid,Eide,43,female,Norway,Private,81,bachelors,156,80.0,82,81.0,1,Medium
+Hanna,Andresen,45,female,Norway,Private,85,bachelors,156,87.0,82,84.5,1,Medium
+Jorunn,Eliassen,47,female,Norway,Private,86,bachelors,156,80.0,78,79.0,1,Medium
+Sebastian,Kristiansen,48,male,Norway,Private,75,bachelors,148,76.0,73,74.5,1,Medium
+Camilla,Mikkelsen,50,female,Norway,Private,95,masters,160,84.0,90,87.0,1,High
+Prof,Birkeland,22,male,Norway,BI Residence,45,high school,116,33.0,30,31.5,0,Low
+Hanna,Isaksen,24,female,Norway,BI Residence,50,high school,114,30.0,50,40.0,0,Low
+Kristine,Berg,26,female,Norway,BI Residence,55,high school,140,61.0,56,58.5,1,Low
+Carmen,Rodríguez,28,female,Spain,BI Residence,78,bachelors,156,80.0,55,67.5,1,Medium
+Odd,Ahmed,30,male,Norway,BI Residence,82,bachelors,156,82.0,65,73.5,1,Medium
+Gunnar,Brekke,32,male,Norway,BI Residence,81,bachelors,158,85.0,83,84.0,1,High
+Gerd,Bakken,35,female,Norway,BI Residence,92,masters,160,87.0,88,87.5,1,High
+Aisha,Nakaweesi,37,female,Uganda,Private,55,diploma,142,66.0,58,62.0,1,Low
+Kato,Muwanguzi,39,male,Uganda,Private,80,bachelors,156,81.0,69,75.0,1,Medium
+Nansubuga,Nakalema,41,female,Uganda,Private,86,bachelors,154,81.0,91,86.0,1,Medium
+Joakim,Edvardsen,44,male,Norway,Private,78,diploma,152,80.0,79,79.5,1,Medium
+Don,Pettersen,46,male,Norway,Private,76,diploma,156,85.0,45,65.0,1,Medium
+Perry,Rønning,71,female,Norway,Private,30,doctorate,120,31.0,42,36.5,1,Low
+Frank,Abrahamsen,23,male,Norway,BI Residence,68,high school,152,75.85333333333334,70,72.92666666666668,0,Medium
+Line,Næss,25,female,Norway,BI Residence,98,high school,160,90.0,90,90.0,1,High
+Thor,Sandvik,27,male,Norway,BI Residence,85,bachelors,158,84.0,90,87.0,1,High
+Petter,Ellingsen,29,male,Norway,BI Residence,75,diploma,156,81.0,74,77.5,1,Medium
+Sindre,Hansen,31,male,Norway,BI Residence,95,bachelors,158,87.0,99,93.0,1,High
+Simen,Myhre,33,female,Norway,BI Residence,50,diploma,144,69.0,33,51.0,1,Medium
+Bjørg,Fredriksen,35,male,Norway,BI Residence,68,diploma,136,60.0,78,69.0,1,Low
+Trond,Karlsen,37,female,Norway,Private,45,bachelors,142,57.0,50,53.5,1,Low
+Emily,Thompson,39,female,Uk,Private,90,masters,158,85.0,74,79.5,1,High
+Unni,Jacobsen,41,female,Norway,Private,90,masters,156,80.0,83,81.5,1,Medium
+Grethe,Brekke,43,female,Norway,Private,96,masters,158,87.0,92,89.5,1,High
+Ruth,Pedersen,45,female,Norway,Private,95,masters,160,88.0,86,87.0,1,High
+Inger,Jensen,47,male,Norway,Private,89,doctorate,160,86.0,60,73.0,1,High
+Peninah,Andresen,22,female,Norway,BI Residence,78,high school,148,78.0,74,76.0,0,Medium
+Berit,Eide,24,female,Norway,BI Residence,54,high school,136,57.0,50,53.5,0,Low
+Jenny,Kristoffersen,26,female,Norway,BI Residence,68,high school,124,48.0,62,55.0,1,Low
+Thea,Knutsen,28,male,Norway,BI Residence,69,high school,120,45.0,70,57.5,1,Low
+Dag,Arnesen,30,male,Norway,BI Residence,95,diploma,160,90.0,89,89.5,1,High
+Mwanaidi,Ali,32,female,Somalia,BI Residence,82,bachelors,156,84.0,59,71.5,1,Medium
+Bjørn,Pedersen,21,female,Norway,BI Residence,70,high school,138,69.0,47,58.0,0,Low
+Chinedu,Morison,36,male,Nigeria,Private,28,diploma,120,15.0,67,41.0,1,Low
+Irene,Strømertan,38,female,Norway,Private,80,masters,158,84.0,50,67.0,1,High
+Chinedu,Okafor,69,male,Nigeria,Private,94,doctorate,160,87.0,88,87.5,1,High
+Marianne,Ruud,42,male,Norway,Private,91,doctorate,158,84.0,82,83.0,1,High
+Jens,Lunde,25,male,Norway,BI Residence,90,high school,156,81.0,100,90.5,1,Medium
+Morten,Olsen,46,female,Norway,Private,94,doctorate,160,90.0,77,83.5,1,High
+Karoline,Ahmed,26,female,Norway,BI Residence,76,high school,156,84.0,61,72.5,1,Medium
+Ola,Bakke,50,female,Norway,Private,81,bachelors,158,87.0,46,66.5,1,High
+Tore,Abrahamsen,22,female,Norway,BI Residence,73,high school,144,70.0,55,62.5,0,Medium
+Caroline,Narocho,23,female,Norway,BI Residence,90,high school,160,87.0,73,80.0,0,High
+Silvia,Berg,25,female,Norway,BI Residence,81,high school,158,85.0,46,65.5,1,High
+Valentino,Ojiambo,27,male,Kenya,Sognsvann,85,bachelors,156,84.0,68,76.0,1,Medium
+Peter,Kubebea,29,male,Kenya,Sognsvann,83,bachelors,156,81.0,67,74.0,1,Medium
+Anna,Müller,31,female,Germany,Sognsvann,89,masters,160,87.0,61,74.0,1,High
+Lucas,Schmidt,33,male,Germany,Sognsvann,98,masters,160,87.0,86,86.5,1,High
+Marie,Dubois,35,female,France,Sognsvann,69,bachelors,144,69.0,45,57.0,1,Medium
+Thomas,García,37,male,Spain,Private,80,bachelors,152,78.0,62,70.0,1,Medium
+Emma,Janssen,39,female,Netherlands,Private,81,masters,160,80.0,71,75.5,1,High
+Maximilan,Martini,50,male,Italy,Private,74,masters,140,63.0,60,61.5,1,Low
+Clara,Bernard,43,female,France,Private,80,bachelors,150,75.0,43,59.0,1,Medium
+Julian,Nielsen,31,male,Denmark,Sognsvann,90,masters,158,84.0,83,83.5,1,High
+Sophie,Brown,33,female,Uk,Sognsvann,96,masters,158,85.0,90,87.5,1,High
+Leon,Bauer,35,male,Germany,Sognsvann,90,masters,160,87.0,74,80.5,1,High
+Mohammed,Salim,31,male,Somalia,Sognsvann,35,masters,144,72.0,90,81.0,1,Medium
